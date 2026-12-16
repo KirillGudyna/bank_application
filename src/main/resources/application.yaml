@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: concurrent-banking-system
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.example.banking: INFO
